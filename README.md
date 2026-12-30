@@ -1,16 +1,16 @@
-![CS50 Scratch](https://github.com/abidsaem/CS50-Scratch-Solutions/assets/158012888/300f5182-ccee-4cf5-a8bf-bb36ee18da06)
+# CS50's Introduction to Programming with Scratch — learning archive
 
+This repository preserves nine Scratch project files organized by week, including a final project, from the introductory course. It is a coursework archive rather than an actively developed application or an original commercial product.
 
-# CS50S
+## Explore
 
->This is CS50's Introduction to Programming with Scratch
+Open an individual `.sb3` file in Scratch (online or with the Scratch desktop editor). The automated check validates Scratch ZIP structure and project metadata; it does not run or score the projects.
 
-Disclaimer
-----------
+## Academic integrity and attribution
 
->❗ The following codes are for educational purpose only and not intended to be used / submitted as your own solutions.
->❗ Cheating violates the [Academic Honesty](https://cs50.harvard.edu/scratch/2024/honesty/) of the course, not to mention it's totally pointless if you actually want to learn programming.
+- [Original CS50 Scratch course](https://cs50.harvard.edu/scratch/2024/)
+- [Course academic honesty policy](https://cs50.harvard.edu/scratch/2024/honesty/)
 
+The existing files are retained for educational review. Do not submit these projects as your own solutions. Course materials and third-party assets retain their respective rights. No claim of independent commercial ownership is made.
 
-
-[Take The Course Here](https://cs50.harvard.edu/scratch/2024/)
+No deployment, credentials or external service is required.
