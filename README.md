@@ -1,6 +1,6 @@
 # CS50's Introduction to Programming with Scratch — learning archive
 
-This repository preserves nine Scratch project files organized by week, including a final project, from the introductory course. It is a coursework archive rather than an actively developed application or an original commercial product.
+This repository preserves five structurally readable Scratch project files from Weeks 1–5 of the introductory course. The previously checked-in Weeks 6–9 files contained only a two-byte line ending and were not Scratch projects. Those empty placeholders have been removed from the current tree; the original history is preserved. Restoring the missing assignments requires the original author-provided project files. It is a coursework archive rather than an actively developed application or an original commercial product.
 
 ## Explore
 
